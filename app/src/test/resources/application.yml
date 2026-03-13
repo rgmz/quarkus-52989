@@ -1,0 +1,6 @@
+quarkus:
+  datasource:
+    db-kind: postgresql
+    devservices:
+      enabled: true
+      reuse: false
